@@ -1,0 +1,8 @@
+{
+  "schema": "public-freeze-record-v1",
+  "statement": "Hash commitment to a frozen confirmation-experiment package, published before any confirmation run. The package contents stay private until publication; they can then be checked against these values.",
+  "manifest_sha256": "c8e0a46d65f5436e517443a58a13f6bc0fa840e09c912d8533c097ba17e00853",
+  "manifest_file": "docs/pinned/2026-12-05-confirmation-frozen/manifest.json",
+  "fixed_code_commit": "f46f99097e4d52ce0e4a06e69655b979d57b772c",
+  "distribution_commit": "94b48c1e2777cf87739437f6f6316e61922e0075"
+}
